@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Interface changes (0.2.1)
+
+- Grouped the map links in a desktop sidebar and a mobile navigation drawer, with the current section highlighted.
+- Added section counts, highlighted search matches and a full-table view for filtered rows. Kept row headings visible when scrolling narrow tables horizontally.
+- Retained the source material, assessments and verification date from the 0.2.0 reference.
+
 ### Added
 
 - Added Coding Plan Index to the third-party Coding Plan comparison references.
